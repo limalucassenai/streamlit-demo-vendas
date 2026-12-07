@@ -7,7 +7,7 @@ st.set_page_config(page_title="Dashboard de Vendas", page_icon="📊", layout="w
 
 @st.cache_data
 def carregar() -> pd.DataFrame:
-    return pd.read_csv("data/vendas.csv", parse_dates=["data"])
+    return pd.read_csv("vendas.csv", parse_dates=["data"])
 
 
 df = carregar()
